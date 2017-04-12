@@ -5,6 +5,10 @@
               onmouseover="this.style.color='yellow';"
               onmouseout="this.style.color='white';"
               > Home</a>
+      <a href=".html" style="text-decoration : none; color : white;"
+              onmouseover="this.style.color='yellow';"
+              onmouseout="this.style.color='white';"
+              > Back </a>
     </div>
     <title>
       ABC
